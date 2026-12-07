@@ -1,0 +1,512 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel adoev="2026" csempeMod="MENU" id="26A215" info="Negyedéves/Éves bevallás a szociálpolitikai menetdíj-támogatás személyszállítási tevékenységek szerinti adatairól" mainDocumentId="26A215" major="1" minor="0" mukodesiMod="NORMAL" name="26A215" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Negyedéves/Éves bevallás a szociálpolitikai menetdíj-támogatás személyszállítási tevékenységek szerinti adatairól" webName="26A215" webOnell="false">
+    <Form id="26A215" name="26A215" webDefaultLength="4" webInfo="Negyedéves/Éves bevallás a szociálpolitikai menetdíj-támogatás személyszállítási tevékenységek szerinti adatairól" webName="26A215">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="G_120002.html" fgroupType="NORMAL" id="120002" name="Adózó adatai" wId="FG1">
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C002A</Fid>
+            <Fid>0A0001C004A</Fid>
+            <Fid>0A0001C005A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001C001A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adószám" webLength="4" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001C002A" label="Adóazonosító jele" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adóazonositó" webLength="4" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG3">
+                        <Field id="0A0001C004A" label="Jogelőd adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="jogelőd_adószám" webLength="4" wId="FG1_G1_I1_IG3_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Adózó neve" type="TITLEGROUP" wId="FG1_TG2">
+                <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG1_TG2_V1">
+                    <Field ariaText="Adózó neve" id="0A0001C005A" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adózó_neve" webLength="12" wId="FG1_TG2_V1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120011.html" fgroupType="NORMAL" id="120011" name="Ügyintéző adatai" wId="FG2">
+            <Fid>0A0001C006A</Fid>
+            <Fid>0A0001C007A</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I1">
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG2_G1_I1_IG1">
+                        <Field id="0A0001C006A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ügyintéző_neve" webLength="8" wId="FG2_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G1_I1_IG2">
+                        <Field id="0A0001C007A" label="Telefonszáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ügyintéző_telefonszáma" webLength="4" wId="FG2_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120012" name="Bevallás jellemzői" wId="FG3">
+            <Fid>0A0001D001A</Fid>
+            <Fid>0A0001D002A</Fid>
+            <Fid>0A0001D004A</Fid>
+            <Fid>0A0001D005A</Fid>
+            <Fid>0A0001D006A</Fid>
+            <Fid>0A0001D007A</Fid>
+            <Fid>0A0001C003A</Fid>
+            <Layout label="Bevallási időszak " type="TITLEGROUP" wId="FG3_TG1">
+                <Layout type="GROUP" wId="FG3_TG1_G1">
+                    <Layout type="INLINE" wId="FG3_TG1_G1_I1">
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_TG1_G1_I1_IG1">
+                            <Field id="0A0001D001A" label="Kezdete" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="bev_időszak_kezdete" webLength="3" wId="FG3_TG1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="2026.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP">
+                            <Field id="120029" mandatory="false" readonly="false" searcher="false" separatorType="LABEL" separatorValue="-" style="" type="SEPARATOR" webLength="1" calculated="false" default="false" irids="0" metaType="0"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_TG1_G1_I1_IG3">
+                            <Field id="0A0001D002A" label="Vége" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="bev_időszak_vége" webLength="3" wId="FG3_TG1_G1_I1_IG3_F1" calculated="false" default="false" irids="3" mask="2026.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Bevallás" type="TITLEGROUP" wId="FG3_TG2">
+                <Layout type="GROUP" wId="FG3_TG2_G1">
+                    <Layout type="INLINE" wId="FG3_TG2_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_TG2_G1_I1_IG1">
+                            <Field id="0A0001D004A" label="Jellege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="bev_jelleg" webLength="2" wId="FG3_TG2_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="D_23338.html" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_TG2_G1_I1_IG2">
+                            <Field id="0A0001D005A" label="Gyakorisága" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="bev_gyakoriság" webLength="2" wId="FG3_TG2_G1_I1_IG2_F1" calculated="false" default="false" dynList="false" help="D_23339.html" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_TG2_G1_I1_IG3">
+                            <Field id="0A0001D006A" label="Típusa" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="bev_típus" webLength="2" wId="FG3_TG2_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" help="D_23340.html" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="3"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_TG2_G1_I1_IG4">
+                            <Field id="0A0001D007A" label="Fajtája" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="bev_fajta" webLength="2" wId="FG3_TG2_G1_I1_IG4_F1" calculated="false" default="false" dynList="false" help="D_23348.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Egyéb adatok" type="TITLEGROUP" wId="FG3_TG3">
+                <Layout type="GROUP" wId="FG3_TG3_G1">
+                    <Layout type="INLINE" wId="FG3_TG3_G1_I1">
+                        <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG3_TG3_G1_I1_IG1">
+                            <Field id="0A0001C003A" label="Hibásnak minősített bevallás vonalkódja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="vonalkód" webLength="4" wId="FG3_TG3_G1_I1_IG1_F1" calculated="false" default="false" help="D_23301.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="3" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120028" name="Országos, regionális és elővárosi személysz. közszolg. tev, összekapcsolt vagy integrált személyszállítási közszolgáltatás részeként országos, regionális és elővárosi közlekedési szolgáltató által végzett személysz. közszolg. tev." wId="FG4">
+            <Fid>0B0001C0001AA</Fid>
+            <Fid>0B0001C0002AA</Fid>
+            <Fid>0B0001C0003AA</Fid>
+            <Fid>0B0001C0004AA</Fid>
+            <Fid>0B0001C0005AA</Fid>
+            <Fid>0B0001C0006AA</Fid>
+            <Layout label="Kedvezményes személyszállítási közszolgáltatási tevékenységek" type="SUBTITLE" wId="FG4_ST1">
+                <Layout type="HORIZONTAL" wId="FG4_ST1_H1">
+                    <Field id="0B0001C0001AA" label="1. 50%-os jegy" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A1" webLength="3" wId="FG4_ST1_H1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG4_ST1_H2">
+                    <Field id="0B0001C0002AA" label="2. 50%-os összekapcsolt vagy integrált jegy" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A2" webLength="3" wId="FG4_ST1_H2_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG4_ST1_H3">
+                    <Field id="0B0001C0003AA" label="3. 90%-os bérlet" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A3" webLength="3" wId="FG4_ST1_H3_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG4_ST1_H4">
+                    <Field id="0B0001C0004AA" label="4. 90%-os összekapcsolt vagy integrált bérlet" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A4" webLength="3" wId="FG4_ST1_H4_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="Díjmentes személyszállítási közszolgáltatási tevékenységek" type="SUBTITLE" wId="FG4_ST2">
+                <Layout type="HORIZONTAL" wId="FG4_ST2_H1">
+                    <Field id="0B0001C0005AA" label="5. Autóbuszközlekedés esetén" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A5" webLength="3" wId="FG4_ST2_H1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG4_ST2_H2">
+                    <Field id="0B0001C0006AA" label="6. Vasúti közlekedés (ideértve a vasút-villamos közlekedést is) esetén" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A6" webLength="3" wId="FG4_ST2_H2_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="4" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120026" name="Helyi személyszállítási közszolgáltatási tevékenység, összekapcsolt vagy integrált személyszállítási közszolgáltatás részeként helyi szolgáltató által végzett személyszállítási közszolgáltatási tevékenység" wId="FG5">
+            <Fid>0B0001D0010AA</Fid>
+            <Fid>0B0001D0011AA</Fid>
+            <Fid>0B0001D0012AA</Fid>
+            <Fid>0B0001D0013AA</Fid>
+            <Fid>0B0001D0014AA</Fid>
+            <Fid>0B0001D0015AA</Fid>
+            <Fid>0B0001D0016AA</Fid>
+            <Fid>0B0001D0017AA</Fid>
+            <Fid>0B0001D0018AA</Fid>
+            <Fid>0B0001D0019AA</Fid>
+            <Fid>0B0001D0020AA</Fid>
+            <Fid>0B0001D0021AA</Fid>
+            <Fid>0B0001D0022AA</Fid>
+            <Layout label="Kedvezményes személyszállítási közszolgáltatási tevékenységek" type="SUBTITLE" wId="FG5_ST1">
+                <Layout type="HORIZONTAL" wId="FG5_ST1_H1">
+                    <Field id="0B0001D0010AA" label="10. Budapest" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A10" webLength="3" wId="FG5_ST1_H1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG5_ST1_H2">
+                    <Field id="0B0001D0011AA" label="11. Megyei jogú városok - kizárólag autóbuszra" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A11" webLength="3" wId="FG5_ST1_H2_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG5_ST1_H3">
+                    <Field id="0B0001D0012AA" label="12. Megyei jogú városok - kizárólag villamosra (beleértve a vasút-villamost is)" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A12" webLength="3" wId="FG5_ST1_H3_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG5_ST1_H4">
+                    <Field id="0B0001D0013AA" label="13. Megyei jogú városok - villamosra (beleértve a vasút-villamost is), vagy trolibuszra" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A13" webLength="3" wId="FG5_ST1_H4_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG5_ST1_H5">
+                    <Field id="0B0001D0014AA" label="14. Megyei jogú városok - villamosra és trolibuszra" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A14" webLength="3" wId="FG5_ST1_H5_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG5_ST1_H6">
+                    <Field id="0B0001D0015AA" label="15. Megyei jogú városok - villamosra (beleértve a vasút-villamost is) és autóbuszra" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A15" webLength="3" wId="FG5_ST1_H6_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG5_ST1_H7">
+                    <Field id="0B0001D0016AA" label="16. Megyei jogú városok - autóbuszra, villamosra és trolibuszra (kombinált)" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A16" webLength="3" wId="FG5_ST1_H7_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG5_ST1_H8">
+                    <Field id="0B0001D0017AA" label="17. Egyéb település" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A17" webLength="3" wId="FG5_ST1_H8_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="Díjmentes személyszállítási közszolgáltatási tevékenységek" type="SUBTITLE" wId="FG5_ST2">
+                <Layout type="HORIZONTAL" wId="FG5_ST2_H1">
+                    <Field id="0B0001D0018AA" label="18. Budapest" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A18" webLength="3" wId="FG5_ST2_H1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG5_ST2_H2">
+                    <Field id="0B0001D0019AA" label="19. Villamos (beleértve a vasút-villamost is), trolibusz- és autóbusz-közlekedéssel rendelkező  megyei jogú város" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A19" webLength="3" wId="FG5_ST2_H2_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG5_ST2_H3">
+                    <Field id="0B0001D0020AA" label="20. Villamos- és autóbusz-közlekedéssel rendelkező megyei jogú város" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A20" webLength="3" wId="FG5_ST2_H3_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG5_ST2_H4">
+                    <Field id="0B0001D0021AA" label="21. Kizárólag autóbuszközlekedéssel rendelkező megyei jogú város" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A21" webLength="3" wId="FG5_ST2_H4_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG5_ST2_H5">
+                    <Field id="0B0001D0022AA" label="22. Egyéb település" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A22" webLength="3" wId="FG5_ST2_H5_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="5" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120027" name="Komp- és révközlekedésben nyújtott személyszállítási közszolgáltatási tevékenység, összekapcsolt vagy integrált személyszállítási közszolgáltatás részeként végzett komp- és révközlekedési tevékenység" wId="FG6">
+            <Fid>0B0001E0025AA</Fid>
+            <Fid>0B0001E0026AA</Fid>
+            <Fid>0B0001E0027AA</Fid>
+            <Layout label="Kedvezményes személyszállítási közszolgáltatási tevékenységek" type="SUBTITLE" wId="FG6_ST1">
+                <Layout type="HORIZONTAL" wId="FG6_ST1_H1">
+                    <Field id="0B0001E0025AA" label="25. Jegy" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A25" webLength="3" wId="FG6_ST1_H1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+                <Layout type="HORIZONTAL" wId="FG6_ST1_H2">
+                    <Field id="0B0001E0026AA" label="26. Bérlet" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A26" webLength="3" wId="FG6_ST1_H2_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+            </Layout>
+            <Layout label="Díjmentes személyszállítási közszolgáltatási tevékenységek" type="SUBTITLE" wId="FG6_ST2">
+                <Layout type="HORIZONTAL" wId="FG6_ST2_H1">
+                    <Field id="0B0001E0027AA" label="27. Menetdíj" labelGrid="8" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]A27" webLength="3" wId="FG6_ST2_H1_F1" calculated="false" default="false" irids="3" mask="!ezer" maxLength="11" metaType="2"/>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem id="120025" leaf="true" name="Azonosító adatok" parentId="ROOT_MENUITEM" pos="1" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                    <FieldGroupId>120011</FieldGroupId>
+                    <FieldGroupId>120012</FieldGroupId>
+                </MenuItem>
+                <MenuItem concLevel="KONYVELO" help="M_120001.html" icon="icon-summary-tax.png" id="120001" leaf="true" name="Szociálpolitikai menetdíj-támogatás személyszállítási tevékenységek szerinti bontásban" parentId="ROOT_MENUITEM" pos="2" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120028</FieldGroupId>
+                    <FieldGroupId>120026</FieldGroupId>
+                    <FieldGroupId>120027</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120025"/>
+                <TileMenuItem id="120001"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="warning">
+            <CalcId>101000</CalcId>
+            <CalcId>101001</CalcId>
+            <CalcId>101002</CalcId>
+            <CalcId>101003</CalcId>
+            <CalcId>101004</CalcId>
+            <CalcId>101005</CalcId>
+            <CalcId>101006</CalcId>
+            <CalcId>101007</CalcId>
+            <CalcId>101008</CalcId>
+            <CalcId>101009</CalcId>
+            <CalcId>101010</CalcId>
+            <CalcId>101011</CalcId>
+            <CalcId>101012</CalcId>
+            <CalcId>101013</CalcId>
+            <CalcId>101014</CalcId>
+            <CalcId>101015</CalcId>
+            <CalcId>101016</CalcId>
+            <CalcId>101017</CalcId>
+            <CalcId>101018</CalcId>
+            <CalcId>101019</CalcId>
+            <CalcId>101020</CalcId>
+            <CalcId>101021</CalcId>
+            <Msg>[SZOCIÁLPOLITIKAI MENETDÍJ TÁMOGATÁS SZEMÉLYSZÁLLÍTÁSI TEVÉKENYSÉGEK SZERINTI BONTÁSBAN] Ellenőrizze, hogy az 1-27. mezőkben feltüntetett értékek összege megegyezik-e a 2611-es havi bevallások "JUTTATÁSOK BEVALLÁSA" menüpont "Támogatásnemkód" mező alatti 151 támogatásnemkód "A bevallott juttatás összege" mezőben feltüntetett szociálpolitikai menetdíj-támogatás(ok) összegével. (Hibakód=&lt;M104&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="error">
+            <CalcId>101022</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="3" msgLevel="fatalerror">
+            <CalcId>13820</CalcId>
+            <Msg>A főlap (B) blokkjában az "Adózó adószáma" kötelezően kitöltendő. (Hibakód=&lt;1054823/M001&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="error">
+            <CalcId>13891</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be. (Hibakód=&lt;1065505/a003&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="fatalerror">
+            <CalcId>13986</CalcId>
+            <Msg>Az "Adózó adószáma", vagy az "Adózó adóazonosító jele" mezők közül legalább egyet kötelező kitölteni. (Hibakód=&lt;M011&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="error">
+            <CalcId>13872</CalcId>
+            <Msg>Ha az "Adózó adószámának" első jegye 4,5,6,7, vagy 9,akkor az "Adózó adóazonosító jele" mezőnek is kitöltöttnek kell lennie. (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>13894</CalcId>
+            <Msg>Ha az Ön által feltüntetett adószám első számjegye 1, 2, 3 értékű, akkor a nyomtatvány főlapján nem töltheti ki az adóazonosító jelet. (Hibakód=&lt;1065515/b006&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="error">
+            <CalcId>13892</CalcId>
+            <Msg>Az Ön által feltüntetett adóazonosító jel hibás. (Hibakód=&lt;1065511/b002&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="warning">
+            <CalcId>13987</CalcId>
+            <Msg>[Főlap] Ha Ön rendelkezik adószámmal, akkor kérjük azt (is) tüntesse fel (csak az adóazonosító jel van kitöltve). (Hibakód=&lt;M006&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>13815</CalcId>
+            <Msg>[AZONOSÍTÓ ADATOK] A "Hibásnak minősített bevallás vonalkódja" mezőben számjegy hiba van (10 számjegyűnek kell lennie). (Hibakód=&lt;M002&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="warning">
+            <CalcId>13829</CalcId>
+            <Msg>[AZONOSÍTÓ ADATOK]  Csak akkor tölthető ki a hibásnak minősített bevallás vonalkódja, ha az adóhatóságtól az előzőleg elektronikus úton benyújtott, azonos időszakú 26A215-ös bevallása hibája miatt kiértesítő levelet kapott és a hibát kívánja javítani jelen bevallással. A kiértesítő levél "Javítandó bevallás" rovatából a bizonylattípus után megadott 10 jegyű számsort (a javítandó bevallás iktatószámát) kell itt feltüntetni. (Hibakód=&lt;M003&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>13871</CalcId>
+            <Msg>[AZONOSÍTÓ ADATOK] Nem lehet kitöltött a "Jogelőd adószáma", amennyiben az "Adózó adószáma" mező üres. (Hibakód=&lt;M010&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>13895</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be.  (Hibakód=&lt;1065551/q002&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="error">
+            <CalcId>13957</CalcId>
+            <Msg>[AZONOSÍTÓ ADATOK] Az "Adózó adószáma" és a "Jogelőd adószáma" nem lehet azonos. (Hibakód=&lt;M009&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="fatalerror">
+            <CalcId>13817</CalcId>
+            <Msg>Főlkap][Adózó adatai] Az "Adózó neve" kötelezően kitöltendő. (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="warning">
+            <CalcId>13949</CalcId>
+            <CalcId>13950</CalcId>
+            <Msg>[AZONOSÍTÓ ADATOK] Kérjük, hogy az esetleges későbbi egyeztetések érdekében az - ügyintéző neve és telefonszáma - adatokat szíveskedjen kitölteni. (Hibakód=&lt;M021&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>13821</CalcId>
+            <Msg>[AZONOSÍTÓ ADATOK] Ha az ügyintéző neve és a  telefonszáma mezők közül valamelyik kitöltött, akkor mindkettőt ki kell tölteni.   (Hibakód=&lt;M020&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="error">
+            <CalcId>13831</CalcId>
+            <CalcId>13833</CalcId>
+            <Msg>[AZONOSÍTÓ ADATOK] A bevallási időszak kezdő és záró dátumát kötelező kitölteni. (Hibakód=&lt;M031&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="error">
+            <CalcId>13911</CalcId>
+            <Msg>A bevallási időszak végdátuma nem lehet korábbi, mint a bevallási időszak kezdő dátuma. (Hibakód=&lt;1065546/n018&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="error">
+            <CalcId>13822</CalcId>
+            <Msg>[AZONOSÍTÓ ADATOK] A "bevallás jellege" mező H (helyesbítés) vagy üres lehet. (Hibakód=&lt;M033&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="error">
+            <CalcId>13824</CalcId>
+            <Msg>[AZONOSÍTÓ ADATOK] A "bevallás gyakorisága" mezőt kötelező kitölteni. (Hibakód=&lt;M034&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="error">
+            <CalcId>13825</CalcId>
+            <Msg>[AZONOSÍTÓ ADATOK] A "bevallás gyakorisága" "E" vagy "N" lehet. (Hibakód=&lt;M035&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="error">
+            <CalcId>13921</CalcId>
+            <Msg>[AZONOSÍTÓ ADATOK] Ha a bevallási időszak nagyobb, mint egy negyedéves időszak, a bevallás gyakoriságánál "E"-t kell jelölnie. (Hibakód=&lt;M043&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="error">
+            <CalcId>13968</CalcId>
+            <Msg>[AZONOSÍTÓ ADATOK] Ha a "bevallás gyakorisága": "E" és a bevallás típusa nincs kitöltve, a bevallási időszak 2026.01.01- 2026.12.31. (Hibakód=&lt;M036&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="error">
+            <CalcId>13969</CalcId>
+            <Msg>[AZONOSÍTÓ ADATOK] Ha a bevallás típusa nem kitöltött, a negyedéves bevallás esetén a bevallási időszak kezdő napja a tárgynegyedév első napja, a bevallási időszak zárónapja pedig a tárgynegyedév utolsó napja. (Hibakód=&lt;M039&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="error">
+            <CalcId>13982</CalcId>
+            <CalcId>13983</CalcId>
+            <Msg>Ha csak az adózóazonosító jel van kitöltve, akkor a bevallás típusa és fajtája kódkocka nem tölthető ki.  (Hibakód=&lt;1065576/x043&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="error">
+            <CalcId>13918</CalcId>
+            <Msg>[AZONOSÍTÓ ADATOK] Ha a Bevallás típusa: "D", a bevallás fajtája csak 1 vagy 2 lehet. (Hibakód=&lt;M044&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="error">
+            <CalcId>13978</CalcId>
+            <Msg>Ha a bevallás típusa kódkockában D (kényszertörlési eljárás) jelzés szerepel, akkor a bevallás fajtája mező értéke csak 1, vagy 2 lehet. (Hibakód=&lt;1065577/x044&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="error">
+            <CalcId>13979</CalcId>
+            <Msg>Ha a bevallás típusa F (felszámolás), V (végelszámolás) vagy D (kényszertörlési eljárás), akkor a bevallás fajtáját is ki kell tölteni. (Hibakód=&lt;x013&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="error">
+            <CalcId>13980</CalcId>
+            <Msg>Ha a bevallás típusa nem F (felszámolás), nem V (végelszámolás), nem D (kényszertörlési eljárás) vagy üres, akkor a bevallás fajtája nem lehet kitöltött. (Hibakód=&lt;x014&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="error">
+            <CalcId>13981</CalcId>
+            <Msg>Ha a Bevallás fajtája mező kitöltött, akkor a Bevallás típusa mezőnek is kitöltöttnek kell lenni. (Hibakód=&lt;1065573/x040&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="error">
+            <CalcId>13967</CalcId>
+            <Msg>[SZOCIÁLPOLITIKAI MENETDÍJ TÁMOGATÁS SZEMÉLYSZÁLLÍTÁSI TEVÉKENYSÉGEK SZERINTI BONTÁSBAN] Legalább egy sornak kitöltöttnek kell lennie. (Hibakód=&lt;M103&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="warning">
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <CalcId>13961</CalcId>
+            <Msg>[SZOCIÁLPOLITIKAI MENETDÍJ TÁMOGATÁS SZEMÉLYSZÁLLÍTÁSI TEVÉKENYSÉGEK SZERINTI BONTÁSBAN] Ha az összegadat 4 karakternél nagyobb, kérjük, ellenőrizze, hogy ezer forintban van-e kitöltve a rovat. (Hibakód=&lt;M101&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="warning">
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <CalcId>13960</CalcId>
+            <Msg>[SZOCIÁLPOLITIKAI MENETDÍJ TÁMOGATÁS SZEMÉLYSZÁLLÍTÁSI TEVÉKENYSÉGEK SZERINTI BONTÁSBAN] Ha az összegadat 5 karakternél nagyobb, kérjük, ellenőrizze, hogy ezer forintban van-e kitöltve a rovat. (Hibakód=&lt;M100&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="error">
+            <CalcId>13963</CalcId>
+            <Msg>[Főlap] C) blokk - A 26A215-01-es lapból csak 1 db-ot lehet benyújtani és a főlap (C) blokkjában ezt jelölni kell (1-gyel).  (Hibakód=&lt;1065496/M045&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="error">
+            <CalcId>13984</CalcId>
+            <Msg>Futtassa a számított mezők újraszámítását! (Hibakód=&lt;1054833/w010&gt;)</Msg>
+        </Message>
+        <Message id="37" msgLevel="warning">
+            <CalcId>100004</CalcId>
+            <CalcId>100022</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100023</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100024</CalcId>
+            <CalcId>100013</CalcId>
+            <CalcId>100014</CalcId>
+            <CalcId>100015</CalcId>
+            <CalcId>100025</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100019</CalcId>
+            <CalcId>100020</CalcId>
+            <CalcId>100021</CalcId>
+            <Msg>Ellenőrizze, hogy valóban ezer forintban adta meg az adatot! (Hibakód=&lt;m005&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120011</SearchFieldGroupId>
+        <SearchFieldGroupId>120012</SearchFieldGroupId>
+        <SearchFieldGroupId>120028</SearchFieldGroupId>
+        <SearchFieldGroupId>120026</SearchFieldGroupId>
+        <SearchFieldGroupId>120027</SearchFieldGroupId>
+        <ValuesList id="-1502366581" index="1">
+            <List>H=adózói javítás (helyesbítés)</List>
+            <Value>H</Value>
+        </ValuesList>
+        <ValuesList id="891886460" index="2">
+            <List>N=negyedéves</List>
+            <List>E=éves</List>
+            <Value>N</Value>
+            <Value>E</Value>
+        </ValuesList>
+        <ValuesList id="468889383" index="3">
+            <List>F=felszámolás</List>
+            <List>V=végelszámolás</List>
+            <List>A=átalakulás, egyesülés, szétválás</List>
+            <List>E=egyéni vállalkozói megszűnés</List>
+            <List>M=egyéb jogutód nélküli megszűnés</List>
+            <List>B=EU más tagállamában illetőséggel bíró gazdasági társaságba történő beolvadás</List>
+            <List>D=kényszertörlési eljárás</List>
+            <Value>F</Value>
+            <Value>V</Value>
+            <Value>A</Value>
+            <Value>E</Value>
+            <Value>M</Value>
+            <Value>B</Value>
+            <Value>D</Value>
+        </ValuesList>
+        <ValuesList id="-423394766" index="4">
+            <List>1=megelőző időszakra vonatkozó bevallás</List>
+            <List>2=eljárás alatti időszakra vonatkozó bevallás</List>
+            <List>3=az eljárást lezáró bevallás</List>
+            <Value>1</Value>
+            <Value>2</Value>
+            <Value>3</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
